@@ -12,7 +12,7 @@
     "next": "15",
     "react": "19.2.3",
     "react-dom": "19.2.3",
-    "smarthr-ui": "^83"
+    "smarthr-ui": "https://pkg.pr.new/kufu/smarthr-ui@49b5f91"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

@@ -8,7 +8,6 @@ import {
   Text,
   TextLink,
 } from "smarthr-ui";
-import { SomeComponent } from "./SomeComponent";
 
 export default function Home() {
   return (
@@ -29,8 +28,6 @@ export default function Home() {
             >
               別ページへ
             </TextLink>
-
-            <SomeComponent />
           </Base>
         </Stack>
       </Container>
